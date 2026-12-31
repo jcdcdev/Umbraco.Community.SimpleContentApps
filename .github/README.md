@@ -7,7 +7,7 @@
 [![Project Website](https://jcdc.dev/badge/Project%20Website/primary/laptop)](https://jcdc.dev/umbraco-packages/simple-content-apps)
 
 
-This packages aims to help developers quickly put together Umbraco ContentApps using C#.
+This package aims to help developers quickly put together Umbraco ContentApps using C#.
 
 - Simplifies C# based ContentApp creation
 - Supports both Views & View Components
