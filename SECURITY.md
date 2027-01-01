@@ -2,13 +2,7 @@
 
 ## Supported Versions
 
-The following table outlines the versions of the project that are currently supported with security & feature updates:
-
-> [!NOTE]
-> Once a version starts its security phase, it will no longer receive feature updates. Only critical bug fixes and security updates will be provided.
-
-| Package Version | Umbraco Version | Security Phase Start | End of Life |
-|-----------------|-----------------|----------------------|-------------|
+There are currently no supported versions of this package.
 
 ## Unsupported Versions
 
