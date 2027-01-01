@@ -7,7 +7,7 @@
 [![Project Website](https://jcdc.dev/badge/Project%20Website/primary/laptop)](https://jcdc.dev/umbraco-packages/simple-content-apps)
 
 
-This packages aims to help developers quickly put together Umbraco ContentApps using C#.
+This package aims to help developers quickly put together Umbraco ContentApps using C#.
 
 - Simplifies C# based ContentApp creation
 - Supports both Views & View Components
@@ -18,17 +18,10 @@ This packages aims to help developers quickly put together Umbraco ContentApps u
 Looking for Umbraco Workspace Views? Check out [Umbraco.Community.SimpleWorkspaceViews](https://github.com/jcdcdev/Umbraco.Community.SimpleWorkspaceViews)
 
 
-> [!IMPORTANT]
-> Version 13 will only receive security updates and no new features.
+> [!WARNING]
+> Version 13 is no longer supported and is End of Life (EOL).
 
 > Please review the [security policy](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps?tab=security-ov-file#supported-versions) for more information.
-
-## Installation
-
-### Install Package
-```powershell
-dotnet add package Umbraco.Community.SimpleContentApps 
-```
 
 ## Security
 

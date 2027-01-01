@@ -2,15 +2,7 @@
 
 ## Supported Versions
 
-The following table outlines the versions of the project that are currently supported with security & feature updates:
-
-> [!NOTE]
-> Once a version starts its security phase, it will no longer receive feature updates. Only critical bug fixes and security updates will be provided.
-
-| Package Version | Umbraco Version | Security Phase Start | End of Life |
-|-----------------|-----------------|----------------------|-------------|
-| [13.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v13) | 13 | 2025-12-14 | 2026-12-14 |
-| [18.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v18) | 18 | 2027-03-25 | 2027-06-25 |
+There are currently no supported versions of this package.
 
 ## Unsupported Versions
 
@@ -18,6 +10,7 @@ The following table outlines the versions of the project that are currently supp
 |-----------------|-----------------|-------------|
 | [10.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v10) | 10 | 2025-06-16 |
 | [12.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v12) | 12 | 2024-06-29 |
+| [13.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v13) | 13 | 2026-12-14 |
 
 
 
