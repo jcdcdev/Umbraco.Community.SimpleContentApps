@@ -12,8 +12,6 @@ There are currently no supported versions of this package.
 | [12.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v12) | 12 | 2024-06-29 |
 | [13.x](https://github.com/jcdcdev/Umbraco.Community.SimpleContentApps/tree/v13) | 13 | 2026-12-14 |
 
-
-
 ## Future Support
 
 Project maintainers plan to support all STS (Short-Term Support) and LTS (Long-Term Support) versions of Umbraco. However, exact release dates cannot be guaranteed.
